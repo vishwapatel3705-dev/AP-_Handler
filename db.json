@@ -1,0 +1,22 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Sony Wireless Headphones",
+      "price": 349.99,
+      "category": "Electronics"
+    },
+    {
+      "id": "2",
+      "name": "Apple iPad Air",
+      "price": 599.00,
+      "category": "Tablets"
+    },
+    {
+      "id": "3",
+      "name": "Samsung Galaxy S24",
+      "price": 899.99,
+      "category": "Smartphones"
+    }
+  ]
+}
